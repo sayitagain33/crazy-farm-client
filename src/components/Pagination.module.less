@@ -1,0 +1,80 @@
+@primary-color: #2e7d32;
+@secondary-color: #4caf50;
+@text-primary: #333;
+@text-secondary: #666;
+
+.paginationContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  background: #fafafa;
+  border-top: 1px solid #e0e0e0;
+}
+
+.paginationLeft {
+  flex: 1;
+}
+
+.paginationInfo {
+  font-size: 13px;
+  color: @text-secondary;
+}
+
+.paginationRight {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.pageSizeSelector {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pageSizeLabel {
+  font-size: 13px;
+  color: @text-secondary;
+  font-weight: 500;
+}
+
+.pageSizeSelect {
+  padding: 6px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 13px;
+  color: @text-primary;
+  background: white;
+  cursor: pointer;
+
+  &:hover {
+    border-color: @primary-color;
+  }
+}
+
+.paginationButtons {
+  display: flex;
+  gap: 8px;
+}
+
+.paginationBtn {
+  padding: 6px 16px;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  background: @primary-color;
+  color: white;
+  cursor: pointer;
+  transition: background 0.2s;
+
+  &:hover:not(:disabled) {
+    background: @secondary-color;
+  }
+
+  &:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+  }
+}

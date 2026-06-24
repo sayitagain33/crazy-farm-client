@@ -1,0 +1,158 @@
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modalContent {
+  background: white;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 500px;
+  max-height: 80vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.modalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  border-bottom: 1px solid #eee;
+  background: #f8f9fa;
+}
+
+.modalHeader h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.modalClose {
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: transparent;
+  font-size: 24px;
+  cursor: pointer;
+  color: #999;
+  border-radius: 50%;
+  transition: all 0.2s;
+}
+
+.modalClose:hover {
+  background: #f0f0f0;
+  color: #333;
+}
+
+.modalFilters {
+  padding: 12px 20px;
+  border-bottom: 1px solid #eee;
+  background: #fafafa;
+}
+
+.filterGroup {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.filterLabel {
+  font-size: 14px;
+  color: #666;
+}
+
+.filterSelect {
+  padding: 6px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  cursor: pointer;
+}
+
+.filterSelect:focus {
+  border-color: #667eea;
+}
+
+.modalBody {
+  flex: 1;
+  overflow-y: auto;
+  padding: 12px 20px;
+}
+
+.emptyLogs {
+  text-align: center;
+  color: #999;
+  padding: 40px 0;
+  font-size: 14px;
+}
+
+.logItem {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  border-bottom: 1px solid #f0f0f0;
+  transition: background 0.2s;
+}
+
+.logItem:last-child {
+  border-bottom: none;
+}
+
+.logItem:hover {
+  background: #fafafa;
+}
+
+.logLeft {
+  flex: 1;
+}
+
+.logType {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.logRemark {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 4px;
+}
+
+.logTime {
+  font-size: 11px;
+  color: #999;
+}
+
+.logRight {
+  text-align: right;
+}
+
+.logIncome {
+  font-size: 16px;
+  font-weight: bold;
+  color: #52c41a;
+}
+
+.logExpense {
+  font-size: 16px;
+  font-weight: bold;
+  color: #ff4d4f;
+}
+
+.logBalance {
+  font-size: 11px;
+  color: #999;
+  margin-top: 4px;
+}

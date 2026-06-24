@@ -1,0 +1,180 @@
+@primary-color: #4caf50;
+@accent-color: #8bc34a;
+@warning-color: #ff9800;
+@danger-color: #f44336;
+@text-color: #333;
+@text-light: #666;
+@bg-color: #f5f5f5;
+@white: #fff;
+
+.inventoryPage {
+  min-height: 100vh;
+  background: @bg-color;
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  padding: 16px;
+  background: @white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+
+  h1 {
+    font-size: 24px;
+    color: @primary-color;
+  }
+}
+
+.backBtn {
+  padding: 8px 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: @white;
+  cursor: pointer;
+  font-size: 14px;
+  color: @text-color;
+
+  &:hover {
+    background: @bg-color;
+  }
+}
+
+.notification {
+  padding: 12px 16px;
+  margin-bottom: 20px;
+  background: #e8f5e9;
+  color: #2e7d32;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  color: @text-light;
+}
+
+.empty {
+  text-align: center;
+  padding: 60px 20px;
+  background: @white;
+  border-radius: 12px;
+
+  p {
+    color: @text-light;
+    margin: 8px 0;
+  }
+}
+
+.inventoryGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 16px;
+}
+
+.inventoryItem {
+  background: @white;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  position: relative;
+}
+
+.quantityBadge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(102, 126, 234, 0.4);
+}
+
+.cropIcon {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  margin-bottom: 4px;
+  background: linear-gradient(135deg, #f5f7fa, #e4e8eb);
+  border-radius: 8px;
+}
+
+.cropIconFallback {
+  font-size: 40px;
+  margin-bottom: 4px;
+  display: block;
+  width: 60px;
+  height: 60px;
+  line-height: 60px;
+  background: linear-gradient(135deg, #f5f7fa, #e4e8eb);
+  border-radius: 8px;
+}
+
+.inventoryItem h3 {
+  font-size: 14px;
+  color: @text-color;
+  margin: 0 0 10px 0;
+  font-weight: 600;
+}
+
+.priceRow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.priceItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.priceValue {
+  font-size: 16px;
+  font-weight: 700;
+  color: @text-color;
+}
+
+.priceLabel {
+  font-size: 10px;
+  color: @text-light;
+  text-transform: uppercase;
+}
+
+.priceDivider {
+  width: 1px;
+  height: 30px;
+  background: #eee;
+}
+
+.sellBtn {
+  width: 100%;
+  padding: 10px;
+  background: @warning-color;
+  color: @white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-top: 12px;
+
+  &:hover:not(:disabled) {
+    background: #f57c00;
+  }
+
+  &:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+  }
+}

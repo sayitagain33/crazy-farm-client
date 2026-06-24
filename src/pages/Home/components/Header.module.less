@@ -1,0 +1,144 @@
+.header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 12px;
+  color: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.headerTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.headerLeft {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.headerLeft h1 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.wsStatus {
+  padding: 2px 6px;
+  border-radius: 8px;
+  font-size: 10px;
+}
+
+.connected {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.disconnected {
+  background: rgba(255, 0, 0, 0.3);
+}
+
+.headerRight {
+  display: flex;
+  gap: 6px;
+}
+
+.btnShop,
+.btnInventory,
+.btnLogout {
+  padding: 4px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.btnShop,
+.btnInventory {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+}
+
+.btnShop:hover,
+.btnInventory:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.btnLogout {
+  background: rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.btnLogout:hover {
+  background: rgba(255, 100, 100, 0.4);
+  color: white;
+}
+
+.headerBottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.userNickname {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+}
+
+.nicknameLabel {
+  font-size: 16px;
+}
+
+.userStats {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.gold {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.level {
+  font-size: 14px;
+  color: #ffd700;
+}
+
+.btnGoldLogs {
+  padding: 4px 8px;
+  border: none;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  cursor: pointer;
+  font-size: 12px;
+  transition: all 0.2s;
+}
+
+.btnGoldLogs:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.btnInventory {
+  position: relative;
+}
+
+.badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background: #ff4444;
+  color: white;
+  font-size: 10px;
+  padding: 2px 5px;
+  border-radius: 10px;
+  min-width: 16px;
+  text-align: center;
+  font-weight: bold;
+}
